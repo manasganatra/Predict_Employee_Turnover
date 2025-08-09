@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Latest-orange.svg)](https://scikit-learn.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 
 ## 📋 Project Overview
 
@@ -125,3 +125,4 @@ predict-employee-turnover/
    - Open the main notebook
    - Execute cells sequentially
    - Interact with the UI controls for model tuning
+
